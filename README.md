@@ -4,19 +4,8 @@
 
 ### A full-stack real-time auction platform built with the MERN stack
 
-[![Live Demo](https://img.shields.io/badge/Live-auction.ihavetech.com-indigo?style=for-the-badge&logo=googlechrome&logoColor=white)](https://auction.ihavetech.com)
-
-![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
-![License](https://img.shields.io/github/license/theavnishkumar/online-auction-system?style=flat-square)
-![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-blue?style=flat-square)
-![Issues](https://img.shields.io/github/issues/theavnishkumar/online-auction-system?style=flat-square)
-![Forks](https://img.shields.io/github/forks/theavnishkumar/online-auction-system?style=flat-square)
-![Stars](https://img.shields.io/github/stars/theavnishkumar/online-auction-system?style=flat-square)
-![Last Commit](https://img.shields.io/github/last-commit/theavnishkumar/online-auction-system?style=flat-square)
 
 **Create auctions · Bid in real-time · Manage everything from an admin panel**
-
-[Live Demo](https://auction.ihavetech.com) · [Report Bug](https://github.com/theavnishkumar/online-auction-system/issues) · [Request Feature](https://github.com/theavnishkumar/online-auction-system/issues) · [Architecture](./ARCHITECTURE.md) · [Learning Guide](./LEARNING_GUIDE.md) · [Backend Docs](./server/README.md) · [Frontend Docs](./client/README.md)
 
 </div>
 
@@ -68,8 +57,6 @@ Most auction system tutorials stop at basic CRUD. This project goes much further
 - **Smart UX** — Hover prefetching, View Transitions API, live countdown timers, auto-winner detection
 - **Deployment-ready** — CI/CD pipeline, Vercel serverless support, AWS EC2 with PM2, graceful shutdown
 
-> Built as a **Major Project for Computer Science Engineering** by [Avnish Kumar](https://github.com/theavnishkumar), designed to be a real-world reference for full-stack MERN development.
->
 > 📖 **New here?** Read the [Architecture Guide](./ARCHITECTURE.md) to understand how the system works, and the [Learning Guide](./LEARNING_GUIDE.md) to see what's implemented, why, and what you can build next.
 
 ---
@@ -388,39 +375,10 @@ The included GitHub Actions workflow (`.github/workflows/deploy.yml`) auto-deplo
 
 ---
 
-## Contributing
-
-Contributions are what make the open source community amazing. Any contributions you make are **greatly appreciated**.
-
-1. **Fork** the repository
-2. **Create** a feature branch (`git checkout -b feature/amazing-feature`)
-3. **Install** dependencies (`cd server && npm i && cd ../client && npm i`)
-4. **Make** your changes following existing code style
-5. **Commit** using [conventional commits](https://www.conventionalcommits.org/) (`git commit -m "feat: add amazing feature"`)
-6. **Push** to your branch (`git push origin feature/amazing-feature`)
-7. **Open** a Pull Request
-
-### Ideas for contribution
-
-- **Payment integration** — Stripe/Razorpay for winning bids
-- **Push notifications** — Real-time bid alerts via WebPush
-- **Advanced search** — Full-text search with filters
-- **User ratings** — Buyer/seller reputation system
-- **Email notifications** — Automated auction activity emails
-- **Testing** — Unit and integration test coverage
-- **Accessibility** — WCAG compliance improvements
-
----
-
-## License
-
-Distributed under the **MIT License**. See [LICENSE](LICENSE) for more information.
-
----
 
 <div align="center">
 
-**Built by [Avnish Kumar](https://github.com/theavnishkumar)**
+**Built by Aryan**
 
 If this project helped you, consider giving it a ⭐
 
